@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/chatter_app/chatter_app.egg-info
+writing ../../build/chatter_app/chatter_app.egg-info/PKG-INFO
+writing dependency_links to ../../build/chatter_app/chatter_app.egg-info/dependency_links.txt
+writing entry points to ../../build/chatter_app/chatter_app.egg-info/entry_points.txt
+writing requirements to ../../build/chatter_app/chatter_app.egg-info/requires.txt
+writing top-level names to ../../build/chatter_app/chatter_app.egg-info/top_level.txt
+writing manifest file '../../build/chatter_app/chatter_app.egg-info/SOURCES.txt'
+reading manifest file '../../build/chatter_app/chatter_app.egg-info/SOURCES.txt'
+writing manifest file '../../build/chatter_app/chatter_app.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/user/Programacao/ros2_ws/build/chatter_app/build
+creating /home/user/Programacao/ros2_ws/build/chatter_app/build/lib
+creating /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+copying chatter_app/listener.py -> /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+copying chatter_app/__init__.py -> /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+copying chatter_app/talker.py -> /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+running install
+running install_lib
+creating /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+copying /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app/listener.py -> /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+copying /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app/__init__.py -> /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+copying /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app/talker.py -> /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+byte-compiling /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app/listener.py to listener.cpython-312.pyc
+byte-compiling /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app/talker.py to talker.cpython-312.pyc
+running install_data
+creating /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index
+creating /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index/resource_index
+creating /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index/resource_index/packages
+copying resource/chatter_app -> /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index/resource_index/packages
+copying package.xml -> /home/user/Programacao/ros2_ws/install/chatter_app/share/chatter_app
+running install_egg_info
+Copying ../../build/chatter_app/chatter_app.egg-info to /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app-0.0.0-py3.12.egg-info
+running install_scripts
+Installing listener script to /home/user/Programacao/ros2_ws/install/chatter_app/lib/chatter_app
+Installing talker script to /home/user/Programacao/ros2_ws/install/chatter_app/lib/chatter_app
+writing list of installed files to '/home/user/Programacao/ros2_ws/build/chatter_app/install.log'

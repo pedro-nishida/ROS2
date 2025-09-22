@@ -1,0 +1,26 @@
+[1.351s] Invoking command in '/home/user/Programacao/ros2_ws/src/calculator_app': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/user/Programacao/ros2_ws/build/calculator_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Programacao/ros2_ws/install/calculator_app/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/calculator_app build --build-base /home/user/Programacao/ros2_ws/build/calculator_app/build install --record /home/user/Programacao/ros2_ws/build/calculator_app/install.log --single-version-externally-managed install_data
+[2.035s] running egg_info
+[2.037s] creating ../../build/calculator_app/calculator_app.egg-info
+[2.061s] writing ../../build/calculator_app/calculator_app.egg-info/PKG-INFO
+[2.063s] writing dependency_links to ../../build/calculator_app/calculator_app.egg-info/dependency_links.txt
+[2.065s] writing entry points to ../../build/calculator_app/calculator_app.egg-info/entry_points.txt
+[2.070s] writing requirements to ../../build/calculator_app/calculator_app.egg-info/requires.txt
+[2.073s] writing top-level names to ../../build/calculator_app/calculator_app.egg-info/top_level.txt
+[2.073s] writing manifest file '../../build/calculator_app/calculator_app.egg-info/SOURCES.txt'
+[2.091s] reading manifest file '../../build/calculator_app/calculator_app.egg-info/SOURCES.txt'
+[2.091s] writing manifest file '../../build/calculator_app/calculator_app.egg-info/SOURCES.txt'
+[2.093s] running build
+[2.095s] running install
+[2.104s] running install_data
+[2.104s] creating /home/user/Programacao/ros2_ws/install/calculator_app/share/ament_index
+[2.104s] creating /home/user/Programacao/ros2_ws/install/calculator_app/share/ament_index/resource_index
+[2.104s] creating /home/user/Programacao/ros2_ws/install/calculator_app/share/ament_index/resource_index/packages
+[2.104s] copying resource/calculator_app -> /home/user/Programacao/ros2_ws/install/calculator_app/share/ament_index/resource_index/packages
+[2.104s] copying package.xml -> /home/user/Programacao/ros2_ws/install/calculator_app/share/calculator_app
+[2.104s] running install_egg_info
+[2.163s] Copying ../../build/calculator_app/calculator_app.egg-info to /home/user/Programacao/ros2_ws/install/calculator_app/lib/python3.12/site-packages/calculator_app-0.0.0-py3.12.egg-info
+[2.167s] running install_scripts
+[2.371s] Installing calculator_client script to /home/user/Programacao/ros2_ws/install/calculator_app/lib/calculator_app
+[2.374s] Installing calculator_server script to /home/user/Programacao/ros2_ws/install/calculator_app/lib/calculator_app
+[2.377s] writing list of installed files to '/home/user/Programacao/ros2_ws/build/calculator_app/install.log'
+[2.427s] Invoked command in '/home/user/Programacao/ros2_ws/src/calculator_app' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/user/Programacao/ros2_ws/build/calculator_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Programacao/ros2_ws/install/calculator_app/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/calculator_app build --build-base /home/user/Programacao/ros2_ws/build/calculator_app/build install --record /home/user/Programacao/ros2_ws/build/calculator_app/install.log --single-version-externally-managed install_data

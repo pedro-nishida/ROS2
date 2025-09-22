@@ -1,0 +1,41 @@
+[2.546s] Invoking command in '/home/user/Programacao/ros2_ws/src/chatter_app': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/user/Programacao/ros2_ws/build/chatter_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/chatter_app build --build-base /home/user/Programacao/ros2_ws/build/chatter_app/build install --record /home/user/Programacao/ros2_ws/build/chatter_app/install.log --single-version-externally-managed install_data
+[2.888s] running egg_info
+[2.889s] creating ../../build/chatter_app/chatter_app.egg-info
+[2.906s] writing ../../build/chatter_app/chatter_app.egg-info/PKG-INFO
+[2.906s] writing dependency_links to ../../build/chatter_app/chatter_app.egg-info/dependency_links.txt
+[2.906s] writing entry points to ../../build/chatter_app/chatter_app.egg-info/entry_points.txt
+[2.906s] writing requirements to ../../build/chatter_app/chatter_app.egg-info/requires.txt
+[2.906s] writing top-level names to ../../build/chatter_app/chatter_app.egg-info/top_level.txt
+[2.907s] writing manifest file '../../build/chatter_app/chatter_app.egg-info/SOURCES.txt'
+[2.954s] reading manifest file '../../build/chatter_app/chatter_app.egg-info/SOURCES.txt'
+[2.954s] writing manifest file '../../build/chatter_app/chatter_app.egg-info/SOURCES.txt'
+[2.954s] running build
+[2.954s] running build_py
+[2.955s] creating /home/user/Programacao/ros2_ws/build/chatter_app/build
+[2.955s] creating /home/user/Programacao/ros2_ws/build/chatter_app/build/lib
+[2.956s] creating /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+[2.956s] copying chatter_app/listener.py -> /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+[2.956s] copying chatter_app/__init__.py -> /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+[2.956s] copying chatter_app/talker.py -> /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app
+[2.956s] running install
+[2.964s] running install_lib
+[2.991s] creating /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+[2.992s] copying /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app/listener.py -> /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+[2.992s] copying /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app/__init__.py -> /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+[2.992s] copying /home/user/Programacao/ros2_ws/build/chatter_app/build/lib/chatter_app/talker.py -> /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app
+[2.993s] byte-compiling /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app/listener.py to listener.cpython-312.pyc
+[2.997s] byte-compiling /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app/__init__.py to __init__.cpython-312.pyc
+[2.997s] byte-compiling /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app/talker.py to talker.cpython-312.pyc
+[2.997s] running install_data
+[2.997s] creating /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index
+[2.997s] creating /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index/resource_index
+[2.997s] creating /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index/resource_index/packages
+[2.997s] copying resource/chatter_app -> /home/user/Programacao/ros2_ws/install/chatter_app/share/ament_index/resource_index/packages
+[2.998s] copying package.xml -> /home/user/Programacao/ros2_ws/install/chatter_app/share/chatter_app
+[2.998s] running install_egg_info
+[3.020s] Copying ../../build/chatter_app/chatter_app.egg-info to /home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages/chatter_app-0.0.0-py3.12.egg-info
+[3.022s] running install_scripts
+[3.166s] Installing listener script to /home/user/Programacao/ros2_ws/install/chatter_app/lib/chatter_app
+[3.171s] Installing talker script to /home/user/Programacao/ros2_ws/install/chatter_app/lib/chatter_app
+[3.172s] writing list of installed files to '/home/user/Programacao/ros2_ws/build/chatter_app/install.log'
+[3.217s] Invoked command in '/home/user/Programacao/ros2_ws/src/chatter_app' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/user/Programacao/ros2_ws/build/chatter_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Programacao/ros2_ws/install/chatter_app/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/chatter_app build --build-base /home/user/Programacao/ros2_ws/build/chatter_app/build install --record /home/user/Programacao/ros2_ws/build/chatter_app/install.log --single-version-externally-managed install_data
